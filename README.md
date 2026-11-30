@@ -26,5 +26,8 @@ Os dois projetos estão em desenvolvimento e o código é privado. Posso mostrar
 #### Ferramentas
 TypeScript, JavaScript, React, Next.js, Tailwind CSS, PostgreSQL, Supabase, Vercel, Cloudflare, Git e GitHub.
 
+#### Certificados
+- [Desafio Empreende com IA](https://github.com/arthur10bravomello-dot/arthur10bravomello-dot/blob/main/certificados/desafio-empreende-com-ia-google-campus.pdf), Google Campus São Paulo em parceria com o IPT e a USP (AUSPIN), novembro de 2026. Hackathon de 9 horas: desenvolvimento de soluções digitais com o Google Gemini para desafios de clima, educação, saúde e cidades inteligentes.
+
 #### Contato
 E-mail: [arthurbravo30@icloud.com](mailto:arthurbravo30@icloud.com)
